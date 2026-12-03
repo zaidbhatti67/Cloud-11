@@ -43,7 +43,6 @@ pipeline {
                     docker rm -f "${CONTAINER_NAME}" 2>/dev/null || true
                     docker run -d \
                         --name "${CONTAINER_NAME}" \
-                        --restart unless-stopped \
                         "${IMAGE_NAME}:${BUILD_NUMBER}"
                 """
             }
